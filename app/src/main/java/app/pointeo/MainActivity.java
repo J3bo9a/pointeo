@@ -179,7 +179,7 @@ public class MainActivity extends Activity {
                 try (FileOutputStream o = new FileOutputStream(f)) {
                     o.write(Base64.decode(b64, Base64.DEFAULT));
                 }
-                final Uri uri = FileProvider.getUriForFile(MainActivity.this, "app.pointeo.files", f);
+                final Uri uri = FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".files", f);
                 final Intent send = new Intent(Intent.ACTION_SEND);
                 send.setType(mime);
                 send.putExtra(Intent.EXTRA_STREAM, uri);

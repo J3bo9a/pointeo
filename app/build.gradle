@@ -6,8 +6,8 @@ android {
         applicationId 'pointeo.apk'
         minSdk 29
         targetSdk 36
-        versionCode 5
-        versionName '1.2.1'
+        versionCode 20
+        versionName '1.2.2'
     }
     lint { checkReleaseBuilds false; abortOnError false }
     buildTypes { release { minifyEnabled false } }
